@@ -1,6 +1,0 @@
-team: teamai-source-demo
-description: 用于验证 TeamAI Git 来源订阅和技能更新的示例仓库。
-repo: https://github.com/947046599/teamai-source-demo.git
-provider: github
-publicSkills:
-  - source-sync-check
